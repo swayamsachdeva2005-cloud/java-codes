@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background:radial-gradient(circle, rgb(200, 198, 209), rgb(28, 202, 233), rgb(141, 142, 223));
+        }
+         dialog {
+            position: fixed;
+            bottom: 80%;
+            border: none;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+
+        }
+        
+
+    </style>
+</head>
+
+<body>
+  <h1>Welcome coders</h1>
+  <input type="text" placeholder="name">
+  <button id="submit"> submit</button>
+  <dialog id="dia"><p> form has been submitted</p>
+        <button id="close"> close</button>
+  </dialog>
+  <script>
+    let submit= document.querySelector("#submit")
+    let dia= document.querySelector("#dia")
+    let close= document.querySelector("#close")
+    submit.addEventListener("click",()=>{
+    dia.showModal();
+    });
+     
+    close.addEventListener("click",()=>{
+    dia.close()})
+
+    
+
+  </script>
+</body>
+</html>

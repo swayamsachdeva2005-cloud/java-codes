@@ -1,0 +1,5 @@
+let id= document.querySelectorAll("#id1")
+console.log(id)
+console.log(id1.matches(".class"))
+console.log(id1.matches(".box"))
+console.log(sp1.closest("#sp1"))

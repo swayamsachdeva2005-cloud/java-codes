@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dialog Example</title>
+</head>
+<body>
+    <button id="openBtn">Open Dialog</button>
+
+    <dialog id="myDialog">
+        <p>This is a dialog box!</p>
+        <button id="closeBtn">Close</button>
+    </dialog>
+
+    <script>
+        const dialog = document.getElementById("myDialog");
+        const openBtn = document.getElementById("openBtn");
+        const closeBtn = document.getElementById("closeBtn");
+
+        openBtn.addEventListener("click", () => {
+            dialog.showModal(); // opens as a modal
+        });
+
+        closeBtn.addEventListener("click", () => {
+            dialog.close(); // closes the dialog
+        });
+    </script>
+</body>
+</html>

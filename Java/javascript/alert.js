@@ -1,0 +1,1 @@
+let a=alert("danger")

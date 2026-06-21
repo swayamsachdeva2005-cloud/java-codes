@@ -1,0 +1,13 @@
+
+*{ padding: 0%;
+    margin: 0%;
+}
+
+    ul {
+ background-color: aquamarine;
+ display: flex;
+ justify-content: space-between;
+ list-style: none;
+ margin-top:0%;
+ text-decoration: none;
+}

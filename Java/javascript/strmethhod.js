@@ -1,0 +1,10 @@
+let c="swAyam"
+console.log(c.length)
+console.log(c.toUpperCase())
+console.log(c)
+console.log(c.toLowerCase())
+console.log(c.replace("a","e"))
+console.log(c)
+console.log(c.slice(2,4))
+console.log(c.concat("\tsachdeva"))
+console.log("sam\"".length)
